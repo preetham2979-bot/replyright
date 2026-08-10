@@ -22,8 +22,5 @@
   "action": {
     "default_popup": "src/extension/popup/popup.html",
     "default_title": "ReplyRight settings"
-  },
-  "icons": {
-    "128": "docs/screens/icon-128.png"
   }
 }
