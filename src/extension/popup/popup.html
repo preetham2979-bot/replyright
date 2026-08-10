@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>ReplyRight settings</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>ReplyRight</h1>
+
+  <label for="api-key">Anthropic API key</label>
+  <input type="password" id="api-key" placeholder="sk-ant-..." />
+  <p class="hint">Stored locally in your browser only. Never sent anywhere but api.anthropic.com.</p>
+
+  <label>Sensitivity</label>
+  <div class="toggle-group">
+    <button id="sensitivity-managers" class="toggle active">Managers only</button>
+    <button id="sensitivity-everyone" class="toggle">Everyone</button>
+  </div>
+
+  <button id="save" class="save-btn">Save</button>
+  <p id="status" class="hint"></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

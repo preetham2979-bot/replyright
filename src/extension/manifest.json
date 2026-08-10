@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "ReplyRight — Tone Checker",
+  "version": "0.1.0",
+  "description": "Subtle, hierarchy-aware tone feedback for workplace messages. Not a grammar checker.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://app.slack.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://app.slack.com/*"
+      ],
+      "js": ["src/shared/config.js", "src/ai/tone-classifier.js", "src/extension/content-script.js"],
+      "css": ["src/extension/overlay.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "src/extension/popup/popup.html",
+    "default_title": "ReplyRight settings"
+  },
+  "icons": {
+    "128": "docs/screens/icon-128.png"
+  }
+}

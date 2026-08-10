@@ -1,0 +1,61 @@
+/* ReplyRight overlay styles — amber, not red (see docs/design-decisions.md) */
+
+.replyright-flag {
+  text-decoration: underline wavy #ba7517;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.replyright-flag.replyright-dismissed {
+  text-decoration: none;
+  cursor: default;
+}
+
+.replyright-tooltip {
+  z-index: 999999;
+  background: #ffffff;
+  border: 1px solid #e5e2d9;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  padding: 12px 14px;
+  max-width: 260px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.replyright-tone-note {
+  font-size: 13px;
+  color: #5f5e5a;
+  margin: 0 0 6px;
+  line-height: 1.4;
+}
+
+.replyright-rewrite {
+  font-size: 14px;
+  color: #1a1a18;
+  margin: 0 0 10px;
+}
+
+.replyright-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.replyright-actions button {
+  flex: 1;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #d3d1c7;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.replyright-actions .replyright-accept {
+  background: #e6f1fb;
+  border-color: #85b7eb;
+  color: #0c447c;
+}
+
+.replyright-actions button:hover {
+  filter: brightness(0.97);
+}
