@@ -44,6 +44,12 @@ async function classifyTone(messageText, recipientTag = "unspecified") {
         "Content-Type": "application/json",
         "x-api-key": apiKey,
         "anthropic-version": "2023-06-01",
+        // Required for direct browser/extension calls — without this header
+        // the API rejects the CORS preflight. This intentionally exposes the
+        // API key client-side, which is fine for a personal prototype but
+        // not for anything with real users (see "What I'd Do Next" in the
+        // case study — move behind a backend proxy before shipping).
+        "anthropic-dangerous-direct-browser-access": "true",
       },
       body: JSON.stringify({
         model: ReplyRightConfig.MODEL,
