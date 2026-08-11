@@ -13,7 +13,7 @@ const ReplyRightConfig = {
     return result.sensitivity || "managers_only"; // "managers_only" | "everyone"
   },
 
-  MODEL: "claude-sonnet-4-6",
+  MODEL: "claude-sonnet-5",
   DEBOUNCE_MS: 1200,
   MAX_FLAGS: 2,
 };
